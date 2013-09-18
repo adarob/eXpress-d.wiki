@@ -23,8 +23,8 @@ The flags that are required are:
 
 An example of how the above flags can be set in a minimal `config.py`:
 ```
-SPARK_HOME=/path/to/spark
-EXPRESS_D_HOME=/path/to/express-d
+SPARK_HOME="/path/to/spark"
+EXPRESS_D_HOME="/path/to/express-d"
 SPARK_CLUSTER_URL="local"
 ...
 EXPRESS_RUNTIME_LOCAL_OPTS = [
@@ -45,3 +45,5 @@ This creates a (humongous) `express-d-assembly.jar` that contains <b>all</b> dep
 To run eXpress-D, simply do:
 
     $ bin/run
+
+The output file has the naming format "hits.<num iterations to convergence>.<time in milliseconds>.<withBias or withoutBias>" and will be created in the `EXPRESS_D_HOME` directory.
