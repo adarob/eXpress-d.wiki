@@ -3,7 +3,9 @@ A guide to running eXpress-D on Amazon's Elastic Compute Cloud (EC2).
 ### Launch a Cluster
 Setup an EC2 account on the [Amazon Web Services (AWS) website](http://aws.amazon.com/).
 
-The `express-d/ec2-scripts` directory contains a copy of Spark's EC2 scripts that launches a cluster and sets up Spark and Hadoop HDFS on it. To actually launch the cluster, do:
+The `express-d/ec2-scripts` directory contains a copy of Spark's EC2 scripts that launches a cluster and sets up Spark and Hadoop HDFS on it. These EC2 scripts are described in detail in [Running Spark on EC2](http://spark.incubator.apache.org/docs/latest/ec2-scripts.html). What follows in this wiki page is a summary of key points.
+
+To launch a fresh cluster, do:
 
     $ cd express-d/ec2-scripts
     $ ./spark-ec2 -k <keypair> -i <key-file> -s <num-slaves> -a <AMI> launch <cluster-name>
@@ -18,8 +20,18 @@ Where...
 
 Another optional, yet very useful, option is `-t <instance-type>`, which allows the user to specify what type of instances to launch (link to [Instance Types](http://aws.amazon.com/ec2/pricing) and [Instance Costs](http://aws.amazon.com/ec2/instance-types/instance-details/)).
 
+The `spark-ec2` script will take a while to complete setup. If at any time the setup process is interrupted (e.g. you accidentally closed a Terminal window while the process is running), then you can resume setup by passing the `--resume` flag to the command above.
 
-### Running eXpress-D on the Cluster
+`spark-ec2` can also be used to stop, resume, or terminate a cluster (see `spark-ec2 --help`).
 
+### Setup eXpress-D on the Cluster
+
+Once `spark-ec2` has finished cluster setup, SSH into the master.
+
+     $ ./spark-ec2 -k key -i key.pem login <cluster-name>
+
+Follow the steps on the [Setting Up and Running eXpress-D](https://github.com/adarob/express-d/wiki/Setting-Up-and-Running-eXpressD) wiki page.
+
+After the `express-d/config/config.py` file has been configured and eXpress-D and Spark have been packaged, run eXpress-D using `bin/run`.
 
 ### Provided (Simulated) Datasets
