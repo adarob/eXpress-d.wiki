@@ -16,7 +16,10 @@ Where...
 * `<key-file>` is the private keypair file for the keypair.
 * `<num-slaves>` is the number of slave instances to launch.
 * `<cluster-name>` is the name to give to your cluster. This will be shown on the Spark WebUI.
-* `-a i-eb977f82` is a pre-built machine image that includes Spark, Hadoop, and eXpress-D sources.
+
+and
+
+* `-a i-eb977f82` specifies a pre-built machine image that includes Spark, Hadoop, and eXpress-D sources.
 
 Another optional, yet very useful, option is `-t <instance-type>`, which allows the user to specify what type of instances to launch (link to [Instance Types](http://aws.amazon.com/ec2/pricing) and [Instance Costs](http://aws.amazon.com/ec2/instance-types/instance-details/)).
 
