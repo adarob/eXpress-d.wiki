@@ -19,7 +19,7 @@ Where ...
 
 and ...
 
-* `-a i-eb977f82` specifies a pre-built machine image that includes Spark, Hadoop, and eXpress-D sources. This image will be used to construct each slave instance VM.
+* `-a i-eb977f82` specifies a pre-built machine image that includes Spark, Hadoop, and eXpress-D sources. This image is used to launch each slave instance.
 
 Another optional, yet very useful, option is `-t <instance-type>`, which allows the user to specify what type of instances to launch (link to [Instance Types](http://aws.amazon.com/ec2/pricing) and [Instance Costs](http://aws.amazon.com/ec2/instance-types/instance-details/)).
 
