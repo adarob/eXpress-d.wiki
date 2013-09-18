@@ -46,4 +46,4 @@ To run eXpress-D, simply do:
 
     $ bin/run
 
-The output file has the naming format "hits.<num iterations to convergence>.<time in milliseconds>.<withBias or withoutBias>" and will be created in the `EXPRESS_D_HOME` directory.
+The output file has the naming format `hits.<num iterations to convergence>.<time in milliseconds>.<withBias or withoutBias>` and will be created in the `EXPRESS_D_HOME` directory.
