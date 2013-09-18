@@ -7,13 +7,11 @@ The selections below offer guides to running eXpress-D locally and on EC2. More 
 ## User Documentation
 All issues and source code is monitored through GitHub (i.e commits, pull requests). For any questions about running locally or distributedly, you can post on the [eXpress users group](https://groups.google.com/forum/#!forum/express-users).
 
-[[Running Locally]]
+[[Running Locally]]: Setup and run eXpress-D on your machine.
 
-[[Running on EC2]]
+[[Running on EC2]]: Setup and run eXpress-D on clusters launched using Amazon's Elastic Compute Cloud (EC2) service.
 
-[[eXpress-D Tuning Guide]]
-
-[[eXpress-D Configuration Guide]]
+[[Configuration and Tuning Guide]]: Optimize eXpress-D's performance.
 
 ## More Information
 Our paper, "Fragment assignment in the cloud with eXpress-D", is under submission!
