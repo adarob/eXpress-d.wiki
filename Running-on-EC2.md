@@ -1,7 +1,7 @@
 A guide to running eXpress-D on Amazon's Elastic Compute Cloud (EC2).
 
-## Setup an Amazon Web Services (AWS) Account
+### Setup an Amazon Web Services (AWS) Account
 
-## Launch a Cluster
+### Launch a Cluster
 
-## Provided (Simulated) Datasets
+### Provided (Simulated) Datasets
