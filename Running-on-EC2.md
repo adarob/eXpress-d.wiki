@@ -10,16 +10,16 @@ To launch a fresh cluster, do:
     $ cd express-d/ec2-scripts
     $ ./spark-ec2 -k <keypair> -i <key-file> -s <num-slaves> -a  launch <cluster-name>
 
-Where...
+Where ...
 
 * `<keypair>` is the name of your EC2 keypair (i.e., the keypair filename without the `.pem` suffix).
 * `<key-file>` is the private keypair file for the keypair.
 * `<num-slaves>` is the number of slave instances to launch.
 * `<cluster-name>` is the name to give to your cluster. This will be shown on the Spark WebUI.
 
-and
+and ...
 
-* `-a i-eb977f82` specifies a pre-built machine image that includes Spark, Hadoop, and eXpress-D sources.
+* `-a i-eb977f82` specifies a pre-built machine image that includes Spark, Hadoop, and eXpress-D sources. This image will be used to construct each slave instance VM.
 
 Another optional, yet very useful, option is `-t <instance-type>`, which allows the user to specify what type of instances to launch (link to [Instance Types](http://aws.amazon.com/ec2/pricing) and [Instance Costs](http://aws.amazon.com/ec2/instance-types/instance-details/)).
 
