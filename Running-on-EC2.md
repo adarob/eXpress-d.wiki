@@ -8,7 +8,7 @@ The `express-d/ec2-scripts` directory contains a copy of Spark's EC2 scripts tha
 To launch a fresh cluster, do:
 
     $ cd express-d/ec2-scripts
-    $ ./spark-ec2 -k <keypair> -i <key-file> -s <num-slaves> -a <AMI> launch <cluster-name>
+    $ ./spark-ec2 -k <keypair> -i <key-file> -s <num-slaves> -a  launch <cluster-name>
 
 Where...
 
@@ -16,7 +16,7 @@ Where...
 * `<key-file>` is the private keypair file for the keypair.
 * `<num-slaves>` is the number of slave instances to launch.
 * `<cluster-name>` is the name to give to your cluster. This will be shown on the Spark WebUI.
-* `<AMI>` is a pre-built machine image that has Spark, Hadoop, and eXpress-D.
+* `-a i-eb977f82` is a pre-built machine image that includes Spark, Hadoop, and eXpress-D sources.
 
 Another optional, yet very useful, option is `-t <instance-type>`, which allows the user to specify what type of instances to launch (link to [Instance Types](http://aws.amazon.com/ec2/pricing) and [Instance Costs](http://aws.amazon.com/ec2/instance-types/instance-details/)).
 
@@ -53,5 +53,4 @@ EXPRESS_RUNTIME_LOCAL_OPTS = [
     OptionSet("targets-file-path", [%s:9000/targets.pb" % SPARK_CLUSTER_URL]),
     ...
 ```
-
 
