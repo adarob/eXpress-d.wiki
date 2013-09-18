@@ -9,7 +9,7 @@ Program flags and properties that can be customized are in the `express-d/config
     $ cd express-d
     $ cp config/config.py.template config/config.py
 
-The flags that are required are:
+The required flags are:
 * `SPARK_HOME`: The absolute path to the home directory of the Spark sources that eXpress-D will compile against.
 * `EXPRESS_D_HOME`: The absolute path to the home directory of the eXpress-D sources, e.g. `path/to/express-d`.
 * `SPARK_CLUSTER_URL`: If running locally, set this to `"local"`. If running on EC2, this should be the URL to the Spark master instance for your cluster. If you used the provided Spark EC2 scripts to launch the cluster, then it works to use `SPARK_CLUSTER_URL = open("/root/spark-ec2/cluster-url", 'r').readline().strip()`.
@@ -17,7 +17,7 @@ The flags that are required are:
     * Required properties:
         * `"hits-file-path"`: This should be the absolute path to the preprocessed, protobuf file that contains alignment data.
         * `"targets-file-path"`: This should be the absolute path to the preprocessed, protobuf file that contains targets data.
-    * Not required, but should be scrutinized:
+    * Optional properties, but should be scrutinized:
         * `"should-use-bias"`: Whether eXpress-D should use its bias model and update relevant parameters. Defaults to `true`.
         * `"should-cache"`: Whether alignments and target datasets should be cached in memory. Defaults to `true`.
 
