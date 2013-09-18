@@ -11,7 +11,7 @@ All issues and source code is monitored through GitHub (i.e commits, pull reques
 
 [[Running on EC2]]: Launch EC2 clusters and run eXpress-D on them.
 
-[[Configuration and Tuning Guide]]: Optimize eXpress-D's performance.
+[[Note on Configuration and Tuning]]
 
 ## More Information
 Our paper, "Fragment assignment in the cloud with eXpress-D", was recently submitted to BMC Bioinformatics.
