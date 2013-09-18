@@ -14,4 +14,4 @@ All issues and source code is monitored through GitHub (i.e commits, pull reques
 [[Configuration and Tuning Guide]]: Optimize eXpress-D's performance.
 
 ## More Information
-Our paper, "Fragment assignment in the cloud with eXpress-D", is under submission!
+Our paper, "Fragment assignment in the cloud with eXpress-D", was recently submitted to BMC Bioinformatics.
