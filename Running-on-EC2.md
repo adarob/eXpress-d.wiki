@@ -47,6 +47,7 @@ HDFS is sufficient for most use EC2 use cases. If any dataset will accessed mult
 After the datasets have been loaded onto HDFS, make sure that `config,py` contains the HDFS path for each file before calling `bin/run`.
 In `config.py`:
 ```
+...
 EXPRESS_RUNTIME_LOCAL_OPTS = [
     OptionSet("hits-file-path", ["%s:9000/hits.1M.pb" % SPARK_CLUSTER_URL]),
     OptionSet("targets-file-path", [%s:9000/targets.pb" % SPARK_CLUSTER_URL]),
