@@ -30,7 +30,7 @@ Once `spark-ec2` has finished cluster setup, SSH into the master.
 
      $ ./spark-ec2 -k key -i key.pem login <cluster-name>
 
-To setup eXpress-D on the master, follow the steps on the [Setting Up and Running eXpress-D](https://github.com/adarob/express-d/wiki/Setting-Up-and-Running-eXpressD) page. The `bin/build` scripts will detect the cluster's slave instances and copy the `expressd` directory to each one.
+To setup eXpress-D on the master, follow the steps on the [Setting Up and Running eXpress-D](https://github.com/adarob/express-d/wiki/Setting-Up-and-Running-eXpressD) page. The `bin/build` scripts will detect the cluster's slave instances and copy the `express-d` directory to each one.
 
 After the `express-d/config/config.py` file has been configured and eXpress-D and Spark have been packaged, run eXpress-D using `bin/run`.
 
