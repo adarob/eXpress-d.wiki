@@ -36,7 +36,12 @@ EXPRESS_RUNTIME_LOCAL_OPTS = [
 ]
 ```
 
-Once flags and properties have been set, eXpress-D is ready to be compiled using the `bin/build` script. This creates a (humongous) `express-d-assembly.jar` that contains <b>all</b> dependencies needed to run eXpress-D (i.e. all eXpress-D, Spark, and Apache commons code is packaged into that jar).
+Once flags and properties have been set, eXpress-D is ready to be compiled using the `bin/build` script.
 
-    $ bin/build
+    $ cd express-d; bin/build
+
+This creates a (humongous) `express-d-assembly.jar` that contains <b>all</b> dependencies needed to run eXpress-D (i.e. all eXpress-D, Spark, and Apache commons jars are packaged into that jar).
+
+To run eXpress-D, simply do:
+
     $ bin/run
