@@ -5,7 +5,7 @@ The selections below offer guides to running eXpress-D locally and on EC2. More 
 [User Documentation](wiki#user-documentation) | [More Information](wiki#more-information)
 
 ## User Documentation
-All issues and source code is monitored through GitHub (i.e commits, pull requests). For any questions about running locally or distributedly, you can post on the [eXpress users group](https://groups.google.com/forum/#!forum/express-users).
+All issues and source code is monitored through GitHub (i.e commits, pull requests). For any questions about these guides, or eXpress-D in general, you can post on the [eXpress users group](https://groups.google.com/forum/#!forum/express-users).
 
 [[Running Locally]]: Setup and run eXpress-D on your machine.
 
