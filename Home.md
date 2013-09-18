@@ -9,7 +9,7 @@ All issues and source code is monitored through GitHub (i.e commits, pull reques
 
 [[Setting Up and Running eXpressD]]
 
-[[Running on EC2]]: Setup and run eXpress-D on Amazon's Elastic Compute Cloud (EC2) clusters. Includes directions on how to launch such clusters.
+[[Running on EC2]]: Launch EC2 clusters and run eXpress-D on them.
 
 [[Configuration and Tuning Guide]]: Optimize eXpress-D's performance.
 
