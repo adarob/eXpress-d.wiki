@@ -7,7 +7,7 @@ The selections below offer guides to running eXpress-D locally and on EC2. More 
 ## User Documentation
 All issues and source code is monitored through GitHub (i.e commits, pull requests). For any questions about these guides, or eXpress-D in general, you can post on the [eXpress users group](https://groups.google.com/forum/#!forum/express-users).
 
-[[Setting Up and Running eXpress-D]]
+[Setting Up and Running eXpress-D](https://github.com/adarob/express-d/wiki/Setting-Up-and-Running-eXpressD)
 
 [[Running on EC2]]: Launch EC2 clusters and run eXpress-D on them.
 
