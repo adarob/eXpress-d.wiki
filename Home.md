@@ -7,11 +7,11 @@ The selections below offer guides to running eXpress-D locally and on EC2. More 
 ## User Documentation
 All issues and source code is monitored through GitHub (i.e commits, pull requests). For any questions about these guides, or eXpress-D in general, you can post on the [eXpress users group](https://groups.google.com/forum/#!forum/express-users).
 
-[[Setting Up and Running eXpressD]]
+[[Setting Up and Running eXpress-D]]
 
 [[Running on EC2]]: Launch EC2 clusters and run eXpress-D on them.
 
 [[Notes on Configuration and Tuning]]
 
 ## More Information
-Our paper, "Fragment assignment in the cloud with eXpress-D", was recently submitted to BMC Bioinformatics.
+Our manuscript, "Fragment assignment in the cloud with eXpress-D", is currently in review.
