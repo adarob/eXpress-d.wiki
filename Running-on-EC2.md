@@ -8,7 +8,7 @@ The `express-d/ec2-scripts` directory contains a copy of Spark's EC2 scripts tha
 To launch a fresh cluster, do:
 
     $ cd express-d/ec2-scripts
-    $ ./spark-ec2 -k <keypair> -i <key-file> -s <num-slaves> -a  launch <cluster-name>
+    $ ./spark-ec2 -k <keypair> -i <key-file> -s <num-slaves> -a ami-0b6d2662 launch <cluster-name>
 
 Where ...
 
@@ -56,4 +56,3 @@ EXPRESS_RUNTIME_LOCAL_OPTS = [
     OptionSet("targets-file-path", [%s:9000/targets.pb" % SPARK_CLUSTER_URL]),
     ...
 ```
-
