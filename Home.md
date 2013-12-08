@@ -1,4 +1,4 @@
-![eXpress-D](http://bio.math.berekely.edu/eXpress/img/logo_d.png)
+![eXpress-D](http://bio.math.berkeley.edu/eXpress/img/logo_d.png)
 
 In eXpress-D, we've implemented a distributed EM solution to the fragment assignment problem using [Spark](http://spark.incubator.apache.org/), a data analytics framework that can scale by leveraging compute clusters within datacenters - "the cloud".  eXpress-D is based on the model of [eXpress](http://bio.math.berkeley.edu/eXpress), but has better accuracy due to its use of the batch EM for optimization.
 
