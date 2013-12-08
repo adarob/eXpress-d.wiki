@@ -14,5 +14,8 @@ All issues and source code is monitored through GitHub (i.e commits, pull reques
 [[Notes on Configuration and Tuning]]
 
 ## Publications
-Roberts A, Feng H, and Pachter L (2013). **Fragment assignment in the cloud with eXpress-D**. BMC Bioinformatics. [[link](http://dx.doi.org/10.1038/nmeth.2251)]
-Roberts A and Pachter L (2013). **Streaming fragment assignment for real-time analysis of sequencing experiments**. Nature Methods. [[link](http://www.biomedcentral.com/1471-2105/14/358)]
+Roberts A, Feng H, and Pachter L (2013). **Fragment assignment in the cloud with eXpress-D**. _BMC Bioinformatics_. [[link](http://dx.doi.org/10.1038/nmeth.2251)]
+
+Roberts A (2013). **Thesis: Ambiguous fragment assignment for high-throughput sequencing experiments**. _EECS Department, University of California, Berkeley_. [[link](http://www.eecs.berkeley.edu/Pubs/TechRpts/2013/EECS-2013-177.html)]
+
+Roberts A and Pachter L (2013). **Streaming fragment assignment for real-time analysis of sequencing experiments**. _Nature Methods). [[link](http://www.biomedcentral.com/1471-2105/14/358)]
