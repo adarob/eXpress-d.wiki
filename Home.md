@@ -18,4 +18,4 @@ Roberts A, Feng H, and Pachter L (2013). **Fragment assignment in the cloud with
 
 Roberts A (2013). **Thesis: Ambiguous fragment assignment for high-throughput sequencing experiments**. _EECS Department, University of California, Berkeley_. [[link](http://www.eecs.berkeley.edu/Pubs/TechRpts/2013/EECS-2013-177.html)]
 
-Roberts A and Pachter L (2013). **Streaming fragment assignment for real-time analysis of sequencing experiments**. _Nature Methods). [[link](http://www.biomedcentral.com/1471-2105/14/358)]
+Roberts A and Pachter L (2013). **Streaming fragment assignment for real-time analysis of sequencing experiments**. _Nature Methods_. [[link](http://www.biomedcentral.com/1471-2105/14/358)]
