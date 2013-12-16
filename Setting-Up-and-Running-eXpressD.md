@@ -1,4 +1,4 @@
-There are only two requirements to running eXpress-D: sources for eXpress-D and Spark. eXpress-D is compatabile with Spark-0.7.X sources that can be found on the Spark [Downloads page](http://spark.incubator.apache.org/downloads.html).
+There are only two requirements to running eXpress-D: sources for eXpress-D and Spark. eXpress-D is compatible with Spark-0.7.X sources that can be found on the Spark [Downloads page](http://spark.incubator.apache.org/downloads.html).
 
 To get eXpress-D sources, clone a local copy of our GitHub repository.
 
@@ -9,15 +9,15 @@ Program flags and properties that can be customized are in the `express-d/config
     $ cd express-d
     $ cp config/config.py.template config/config.py
 
-The required flags are:
-* `SPARK_HOME`: The absolute path to the home directory of the Spark sources that eXpress-D will compile against.
-* `EXPRESS_D_HOME`: The absolute path to the home directory of the eXpress-D sources, e.g. `path/to/express-d`.
-* `SPARK_CLUSTER_URL`: If running locally, set this to `"local"`. If running on EC2, this should be the URL to the Spark master instance for your cluster. If you used the provided Spark EC2 scripts to launch the cluster, then it works to use `SPARK_CLUSTER_URL = open("/root/spark-ec2/cluster-url", 'r').readline().strip()`.
+The required flags in `config.py` are:
+* `SPARK_HOME`: Absolute path to the home directory of the Spark sources that eXpress-D will compile against.
+* `EXPRESS_D_HOME`: Absolute path to the home directory of the eXpress-D sources, e.g. `path/to/express-d`.
+* `SPARK_CLUSTER_URL`: If running locally, set to `"local"`. If running on EC2, this should be the URL to the Spark master instance for your cluster. If you used the provided Spark EC2 scripts to launch the cluster, then it works to use `SPARK_CLUSTER_URL = open("/root/spark-ec2/cluster-url", 'r').readline().strip()`.
 * `EXPRESS_RUNTIME_LOCAL_OPTS`: This represents a list of required and optional properties that the eXpress-D program reads during runtime.
     * Required properties:
-        * `"hits-file-path"`: This should be the absolute path to the preprocessed, protobuf file that contains alignment data.
-        * `"targets-file-path"`: This should be the absolute path to the preprocessed, protobuf file that contains targets data.
-    * Optional properties, but should be scrutinized:
+        * `"hits-file-path"`: Absolute path to the preprocessed, protobuf file that contains alignment data.
+        * `"targets-file-path"`: Absolute path to the preprocessed, protobuf file that contains targets data.
+    * Optional properties:
         * `"should-use-bias"`: Whether eXpress-D should use its bias model and update relevant parameters. Defaults to `true`.
         * `"should-cache"`: Whether alignments and target datasets should be cached in memory. Defaults to `true`.
 
@@ -40,7 +40,7 @@ Once flags and properties have been set, eXpress-D is ready to be compiled using
 
     $ cd express-d; bin/build-and-run
 
-This creates a (humongous) `express-d-assembly.jar` that contains <b>all</b> dependencies needed to run eXpress-D (i.e. all eXpress-D, Spark, and Apache commons jars are packaged into that jar).
+This creates a (fat) `express-d-assembly.jar` that contains <b>all</b> dependencies needed to run eXpress-D (i.e. all eXpress-D, Spark, and Apache commons jars are packaged into that jar).
 
 To run eXpress-D, simply do:
 
