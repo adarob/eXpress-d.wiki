@@ -16,6 +16,8 @@ All issues and source code is monitored through GitHub (i.e commits, pull reques
 [[Notes on Configuration and Tuning]]
 
 ## Publications
+Roberts A (2013). **Ambiguous fragment assignment for high-throughput sequencing experiments**. _EECS Department, University of California, Berkeley_. [[link](http://www.eecs.berkeley.edu/Pubs/TechRpts/2013/EECS-2013-177.pdf)]
+
 Roberts A, Feng H, and Pachter L (2013). **Fragment assignment in the cloud with eXpress-D**. _BMC Bioinformatics_. [[link](http://dx.doi.org/10.1038/nmeth.2251)]
 
 Roberts A (2013). **Thesis: Ambiguous fragment assignment for high-throughput sequencing experiments**. _EECS Department, University of California, Berkeley_. [[link](http://www.eecs.berkeley.edu/Pubs/TechRpts/2013/EECS-2013-177.html)]
