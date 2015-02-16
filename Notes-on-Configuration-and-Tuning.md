@@ -1,4 +1,4 @@
-## Running in Spark (and EC2)
+## Spark (and EC2)
 Spark configurations and JVM tuning are fully described on the Spark website (check out the [Spark configuration guide](http://spark.incubator.apache.org/docs/latest/configuration.html) and [Spark/JVM tuning guide](http://spark.incubator.apache.org/docs/latest/tuning.html)). This wiki page explains the subset of the Spark guide most applicable for running eXpress-D, and includes a general notes on performance tuning based on our experiences with Amazon EC2.
 
 ### Garbage Collections (GC) by the Java Virtual Machine (JVM)
